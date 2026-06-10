@@ -1,0 +1,37 @@
+[
+  {
+    "department": "영업1부",
+    "possible": 11,
+    "completed": 1,
+    "remaining": 10,
+    "entryRate": 9.1
+  },
+  {
+    "department": "영업2부",
+    "possible": 21,
+    "completed": 1,
+    "remaining": 20,
+    "entryRate": 4.8
+  },
+  {
+    "department": "충청영업부",
+    "possible": 6,
+    "completed": 1,
+    "remaining": 5,
+    "entryRate": 16.7
+  },
+  {
+    "department": "호남영업부",
+    "possible": 14,
+    "completed": 0,
+    "remaining": 14,
+    "entryRate": 0.0
+  },
+  {
+    "department": "영남영업부",
+    "possible": 9,
+    "completed": 0,
+    "remaining": 9,
+    "entryRate": 0.0
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "channel": "NC",
+    "storeName": "수원터미널점",
+    "department": "영업2부",
+    "team": "영업10팀",
+    "deposit": 10000000,
+    "rent": 500000,
+    "maintenanceFee": 100000,
+    "storeStatus": "입점 가능",
+    "entryYn": "X"
+  },
+  {
+    "id": 2,
+    "channel": "롯데마트",
+    "storeName": "시흥배곧점",
+    "department": "영업1부",
+    "team": "영업4팀",
+    "deposit": 0,
+    "rent": 0,
+    "maintenanceFee": 0,
+    "storeStatus": "입점 완료",
+    "entryYn": "O"
+  },
+  {
+    "id": 3,
+    "channel": "홈플러스",
+    "storeName": "대전탄방점",
+    "department": "충청영업부",
+    "team": "충청영업팀",
+    "deposit": 0,
+    "rent": 0,
+    "maintenanceFee": 0,
+    "storeStatus": "입점 완료",
+    "entryYn": "O"
+  }
+]

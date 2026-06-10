@@ -1,0 +1,38 @@
+[
+  {
+    "channel": "이마트",
+    "hanatour": 62,
+    "competitor": 20,
+    "note": "모두투어 20"
+  },
+  {
+    "channel": "홈플러스",
+    "hanatour": 54,
+    "competitor": 50,
+    "note": "모두투어 50"
+  },
+  {
+    "channel": "롯데마트",
+    "hanatour": 23,
+    "competitor": 21,
+    "note": "모두투어 21"
+  },
+  {
+    "channel": "롯데백화점",
+    "hanatour": 16,
+    "competitor": 1,
+    "note": "모두투어 1"
+  },
+  {
+    "channel": "현대",
+    "hanatour": 12,
+    "competitor": 1,
+    "note": "한진관광 1"
+  },
+  {
+    "channel": "기타",
+    "hanatour": 16,
+    "competitor": 0,
+    "note": ""
+  }
+]
